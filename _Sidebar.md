@@ -13,4 +13,4 @@
 # Backlog
 * <a href="https://github.com/corentinDallenogare/TFE_CorentinDallenogare_2022/wiki/Users-stories"> Users stories </a>
 * <a href="https://github.com/corentinDallenogare/TFE_CorentinDallenogare_2022/wiki/Contraintes-techniques"> Choix des technologies </a>
-* <a href="https://github.com/corentinDallenogare/TFE_CorentinDallenogare_2022/wiki/Choix-des-Mat%C3%A9riaux---Calculs-de-puissance"> Choix des Matériaux Calculs de puissance </a>
+* <a href="https://github.com/corentinDallenogare/TFE_CorentinDallenogare_2022/wiki/Choix-des-Mat%C3%A9riaux---Calculs-de-puissance"> Choix des Matériaux / Calculs de puissance </a>
