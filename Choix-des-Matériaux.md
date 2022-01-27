@@ -12,3 +12,7 @@ Les leds sont adressables et son en 12V. La référence est : WS2215 <br>
 
 ## Diffusant : 
 Le diffusant est un triangle creux imprimé en PLA, la diffusion de la lumière doit être optimale.
+
+## Alimentation : 
+
+Pour l'alimentation, j'ai choisi une alimentation de 12V 6A. 
