@@ -1,6 +1,6 @@
 ## Description du client
 
-Notre client est une ASBL belge se nommant ```falc'ohm system```. 
+Mon client est une ASBL belge se nommant ```falc'ohm system```. 
 
 Il s'agit d'une structure composée de 4 jeunes ayant pour objectif de louer leurs services d'installation, de sonorisation et d'éclairage. L'ASBL agit principalement dans la région wallone pour des soirées étudiante. 
 
