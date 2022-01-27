@@ -19,6 +19,6 @@ Il s'agit d'une carte ayant les mêmes fonctionnalités qu'un raspberry pi norma
 
 Il possède une connectivité WiFi intégrée à la carte, ce qui me permettra de le connecter au réseau facilement afin de pouvoir le faire agir avec la Web Application.
 
-## Applicatif
+## Applicatif : [[Python]]
 
 J'ai choisi pyhon pour intéragir avec les différentes led. Il est composé de différentes bibliothèque permettant de créer facilement des effets pour les leds adressables
