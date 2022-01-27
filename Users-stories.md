@@ -54,3 +54,8 @@ je souhaite pouvoir avoir un mode stromboscopique<br>
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir me connecter pour accèder aux leds <br>
 > afin de sécuriser l'accès a la gestion des leds
+
+1. Création d'un mode
+> En tant qu’utilisateur, <br>
+je souhaite pouvoir créer un mode <br>
+> afin de laisser parler ma créativité
