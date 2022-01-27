@@ -8,6 +8,9 @@
 
 * <a href="https://github.com/corentinDallenogare/TFE_CorentinDallenogare_2022/wiki/Client"> Description et demande du client </a>
 * <a href="https://github.com/corentinDallenogare/TFE_CorentinDallenogare_2022/wiki/Contraintes-techniques"> Contraintes techniques </a>
+* <a href="https://github.com/corentinDallenogare/TFE_CorentinDallenogare_2022/wiki/Contact-avec-le-client"> Contact avec le client </a>
 
 # Backlog
 * <a href="https://github.com/corentinDallenogare/TFE_CorentinDallenogare_2022/wiki/Users-stories"> Users stories </a>
+* <a href="https://github.com/corentinDallenogare/TFE_CorentinDallenogare_2022/wiki/Contraintes-techniques"> Choix des technologies </a>
+* <a href="https://github.com/corentinDallenogare/TFE_CorentinDallenogare_2022/wiki/Choix-des-Mat%C3%A9riaux---Calculs-de-puissance"> Choix des Matériaux Calculs de puissance </a>
