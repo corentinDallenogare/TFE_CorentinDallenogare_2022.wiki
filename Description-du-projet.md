@@ -1,7 +1,8 @@
 ## Objectifs et valeur ajoutée du projet
 ### Objectifs du projet
 
-L’objectif de mon produit est de permettre à ASBL travaillant dans l'audiovisuel de profiter d'une lumière d'ambiance intéresante lors de leurs soirées.  
+L’objectif de mon produit est de permettre à ASBL travaillant dans l'audiovisuel de profiter d'une lumière d'ambiance intéresante lors de leurs soirées.<br>
+Je veux également faire découvrir le monde des leds adressable aux personnes travaillant dans l'audiovisuel  
 
 
 ## Description - fonctionnalités recherchées
