@@ -1,10 +1,11 @@
-## Frontend : [[React|]]
+## Frontend : [[React]]
 
 Pour le frontend, j'ai décidé d'utiliser React qui est donc une bibliothèque JavaScript open-source, basée sur des composants. Elle est utilisée pour créer des interfaces ou des composants d'interface utilisateur rapides et interactifs pour les utilisateurs d'applications web et mobiles.
 
 Son avantage est qu'il est open source, rapide et évolutif. Le passage du code en react native se fait très facilement afin de déployer une application mobile si voulu.
+React permet également l'utilisation de components externe, ce qui est un point positif pour implémenter des fonctionnalitées complexes.
 
-## Backend : [[Flask|]]
+## Backend : [[Flask]]
 Flask est un microframework offrant toutes les fonctionnalités de base d'une application web. Il permet de le modifier et de l'adapter à nos besoins particuliers grâce aux différentes librairies proposées par Python (tel que Flask-Login permettant de facilement créer un login). 
 
 Il va permettre une utilisation faciles des différents microprogrammes permettant de controler les leds
