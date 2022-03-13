@@ -8,6 +8,8 @@ Celle-ci a déjà organisé plusieurs événements sur louvain la neuve dans le 
 
 ## Demande du client
 
-Le client recherche une solution polivalente pouvent être utilisée dans différentes circonstance. 
+Le client recherche une solution polivalente pouvent être utilisée dans différentes circonstance. L'application doit être utilisable dans deux formats : 
+* format mobile
+* format pc
 
 Il souhaite obtenir un matériel facilement réparable et facilement upgradable. La création d'effet personalisé est également un point positif mais pas indispensable si l'application propose nativement un large choix d'effets.
