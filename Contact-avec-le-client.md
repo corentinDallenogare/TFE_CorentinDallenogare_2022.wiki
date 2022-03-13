@@ -25,3 +25,14 @@ Durant cette réunion, j'ai montré le second prototype au client. Celui-ci est 
 La taille lui convient mieux
 Nous avons également parlé du diffusant. Celui-ci n'était pas tout à fait adapté . Ce qui va devoir être adapté.
 
+## Cinquième réunion : 27/02/2022 
+Durant cette réunion, j'ai montré la première version du site. Je lui ai montré le color picker ainsi que la page "home" 
+
+Le color picker ne lui convenait pas parfaitement, celui-ci va être changé. Les différentes fonctionnalitées implémentées lui conviennent
+
+## Cinsième réunion : 13/03/2022 
+Durant cette réunion, j'ai montré la secondeversion du site. Je lui ai montré le color picker mis à jour ainsi que la page "settings"
+
+Le color picker lui convient actuellement.
+La page settings correspond à ses attentes. 
+
